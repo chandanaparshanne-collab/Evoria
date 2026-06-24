@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evoria | Discover Events Near You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <input class="theme-toggle-input" type="checkbox" id="theme-toggle" aria-label="Toggle dark theme">
+  <header class="site-header">
+    <a class="brand" href="#home">Evoria</a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#discover">Discover</a>
+      <a href="#details">Details</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#planner">Planner</a>
+      <a href="#organizer">Organizer</a>
+    </nav>
+    <div class="header-tools">
+      <label class="theme-toggle" for="theme-toggle" title="Toggle dark and light theme">
+        <span class="sun-icon" aria-hidden="true"></span>
+        <span class="moon-icon" aria-hidden="true"></span>
+      </label>
+      <a class="header-action" href="#planner">Weekend Planner</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img src="assets/evoria-hero.png" alt="Premium event venue display with decor and celebration setup">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <h1>Evoria</h1>
+        <p class="hero-subtitle">Find events near you. Meet people. Earn memories.</p>
+        <form class="search-panel" id="search-form">
+          <label class="search-field">
+            <span>Search</span>
+            <input id="search-input" type="search" placeholder="Find events near you">
+          </label>
+          <label>
+            <span>City</span>
+            <select id="city-select">
+              <option>Bangalore</option>
+              <option>Mumbai</option>
+              <option>Delhi</option>
+              <option>Pune</option>
+            </select>
+          </label>
+          <label>
+            <span>Date</span>
+            <input id="date-input" type="date">
+          </label>
+          <button type="submit">Search Events</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="quick-stats" aria-label="Evoria highlights">
+      <div>
+        <strong>12K+</strong>
+        <span>Active events</span>
+      </div>
+      <div>
+        <strong>80+</strong>
+        <span>Partner cities</span>
+      </div>
+      <div>
+        <strong>4.8</strong>
+        <span>User rating</span>
+      </div>
+      <div>
+        <strong>24/7</strong>
+        <span>Smart discovery</span>
+      </div>
+    </section>
+
+    <section class="section categories" aria-labelledby="categories-title">
+      <div class="section-heading">
+        <p class="eyebrow">Collections</p>
+        <h2 id="categories-title">Choose your next vibe</h2>
+      </div>
+      <div class="category-grid">
+        <a href="#discover" data-category-link="music"><span>Music</span><small>Concerts, open mics, live nights</small></a>
+        <a href="#discover" data-category-link="tech"><span>Tech</span><small>Hackathons, AI talks, startup meets</small></a>
+        <a href="#discover" data-category-link="art"><span>Art</span><small>Gallery walks, craft fairs, design shows</small></a>
+        <a href="#discover" data-category-link="sports"><span>Sports</span><small>Matches, fitness clubs, outdoor games</small></a>
+        <a href="#discover" data-category-link="food"><span>Food</span><small>Crawls, tastings, chef pop-ups</small></a>
+        <a href="#discover" data-category-link="workshops"><span>Workshops</span><small>Hands-on learning and creator sessions</small></a>
+      </div>
+    </section>
+
+    <section class="section discover" id="discover">
+      <div class="section-heading wide">
+        <div>
+          <p class="eyebrow">Discover Events</p>
+          <h2>Featured and trending events</h2>
+        </div>
+        <div class="filter-row" aria-label="Event filters">
+          <button type="button" data-filter="date">Date</button>
+          <button type="button" data-filter="location">Location</button>
+          <button type="button" data-filter="free">Free</button>
+          <button type="button" data-filter="paid">Paid</button>
+        </div>
+      </div>
+
+      <div class="event-grid">
+        <article class="event-card" data-title="AI Startup Weekend" data-category="tech" data-city="Bangalore" data-price="paid" data-date="2026-06-13">
+          <div class="event-art tech">TECH</div>
+          <div class="event-body">
+            <p class="tag">Trending</p>
+            <h3>AI Startup Weekend</h3>
+            <p>Build, pitch, and network with founders, mentors, and investors.</p>
+            <div class="event-meta">
+              <span>Sat, 10:00 AM</span>
+              <span>Bangalore</span>
+              <span>Rs 499</span>
+            </div>
+          </div>
+        </article>
+        <article class="event-card" data-title="Indie Night Live" data-category="music" data-city="Bangalore" data-price="paid" data-date="2026-06-12">
+          <div class="event-art music">MUSIC</div>
+          <div class="event-body">
+            <p class="tag">Featured</p>
+            <h3>Indie Night Live</h3>
+            <p>An outdoor evening with rising artists, food stalls, and community tables.</p>
+            <div class="event-meta">
+              <span>Fri, 7:30 PM</span>
+              <span>Koramangala</span>
+              <span>Paid</span>
+            </div>
+          </div>
+        </article>
+        <article class="event-card" data-title="Street Food Crawl" data-category="food" data-city="Bangalore" data-price="free" data-date="2026-06-14">
+          <div class="event-art food">FOOD</div>
+          <div class="event-body">
+            <p class="tag">Nearby</p>
+            <h3>Street Food Crawl</h3>
+            <p>Explore local bites with a guided route and exclusive tasting stops.</p>
+            <div class="event-meta">
+              <span>Sun, 5:00 PM</span>
+              <span>Indiranagar</span>
+              <span>Free</span>
+            </div>
+          </div>
+        </article>
+        <article class="event-card" data-title="Gallery Walk Evening" data-category="art" data-city="Bangalore" data-price="free" data-date="2026-06-15">
+          <div class="event-art art">ART</div>
+          <div class="event-body">
+            <p class="tag">Creative</p>
+            <h3>Gallery Walk Evening</h3>
+            <p>Visit local studios, meet artists, and explore curated installations.</p>
+            <div class="event-meta">
+              <span>Mon, 6:00 PM</span>
+              <span>Church Street</span>
+              <span>Free</span>
+            </div>
+          </div>
+        </article>
+        <article class="event-card" data-title="Community Sports League" data-category="sports" data-city="Bangalore" data-price="paid" data-date="2026-06-16">
+          <div class="event-art sports">SPORTS</div>
+          <div class="event-body">
+            <p class="tag">Active</p>
+            <h3>Community Sports League</h3>
+            <p>Join casual teams for football, badminton, fitness games, and prizes.</p>
+            <div class="event-meta">
+              <span>Tue, 4:30 PM</span>
+              <span>JP Nagar</span>
+              <span>Rs 199</span>
+            </div>
+          </div>
+        </article>
+        <article class="event-card" data-title="Creator Workshop Lab" data-category="workshops" data-city="Bangalore" data-price="paid" data-date="2026-06-17">
+          <div class="event-art workshops">WORKSHOP</div>
+          <div class="event-body">
+            <p class="tag">Hands-on</p>
+            <h3>Creator Workshop Lab</h3>
+            <p>Learn content planning, design basics, and portfolio presentation.</p>
+            <div class="event-meta">
+              <span>Wed, 11:00 AM</span>
+              <span>Jayanagar</span>
+              <span>Rs 399</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section event-details" id="details">
+      <div class="details-banner">
+        <img src="assets/evoria-hero.png" alt="Decorated event space banner">
+      </div>
+      <div class="details-content">
+        <div>
+          <p class="eyebrow">Event Details Page</p>
+          <h2>Creative Tech Mixer 2026</h2>
+          <p>Meet designers, developers, creators, and startup teams for talks, product demos, and curated networking sessions.</p>
+          <div class="detail-list">
+            <span>Date & Time: Saturday, 6:00 PM - 10:00 PM</span>
+            <span>Location: Bengaluru International Centre</span>
+            <span>Organizer: Future Founders Club</span>
+          </div>
+          <a class="button primary" id="book-ticket" href="#dashboard">Book Ticket</a>
+        </div>
+        <div class="map-card">
+          <span class="map-pin"></span>
+          <strong>Google Maps Preview</strong>
+          <p>Venue, distance, parking, and transit details appear here.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dashboard" id="dashboard">
+      <div class="section-heading">
+        <p class="eyebrow">User Dashboard</p>
+        <h2>Your event activity in one place</h2>
+      </div>
+      <div class="dashboard-grid">
+        <article class="mini-panel">
+          <h3>Saved Events</h3>
+          <p>8 events saved for later.</p>
+        </article>
+        <article class="mini-panel">
+          <h3>Registered Events</h3>
+          <p id="registered-count">3 upcoming tickets confirmed.</p>
+        </article>
+        <article class="mini-panel">
+          <h3>Event History</h3>
+          <p>21 attended events across 6 categories.</p>
+        </article>
+        <article class="mini-panel">
+          <h3>Badges</h3>
+          <p>Networker, Food Explorer, Tech Regular.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="passport-section">
+      <div>
+        <p class="eyebrow">Event Passport</p>
+        <h2>Attend events and earn points</h2>
+        <p>Every check-in adds points to your Event Passport. Unlock perks, badges, and better recommendations as your level grows.</p>
+      </div>
+      <div class="passport-card">
+        <div class="passport-top">
+          <span>Current Level</span>
+          <strong>Adventurer</strong>
+        </div>
+        <div class="progress-track"><span></span></div>
+        <div class="level-row">
+          <span>Explorer</span>
+          <span>Adventurer</span>
+          <span>Legend</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section smart-features">
+      <div class="recommendation-card">
+        <p class="eyebrow">AI Recommendations</p>
+        <h2>Based on your interests</h2>
+        <p>Evoria suggests events automatically from your saved categories, location, budget, and attendance history.</p>
+        <div class="suggestion-list">
+          <span>Tech talks near MG Road</span>
+          <span>Food walks under Rs 500</span>
+          <span>Art workshops this weekend</span>
+        </div>
+      </div>
+      <div class="nearby-card">
+        <p class="eyebrow">Nearby Events</p>
+        <h2>Map view around current location</h2>
+        <div class="map-ui">
+          <span class="dot a"></span>
+          <span class="dot b"></span>
+          <span class="dot c"></span>
+          <span class="route"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section community">
+      <div class="section-heading">
+        <p class="eyebrow">Community</p>
+        <h2>Discuss events before you go</h2>
+      </div>
+      <div class="community-grid">
+        <article>
+          <h3>Comments</h3>
+          <p>"Anyone joining the AI mixer from HSR Layout?"</p>
+        </article>
+        <article>
+          <h3>Event Discussions</h3>
+          <p>Ask questions, share plans, and coordinate with other attendees.</p>
+        </article>
+        <article>
+          <h3>Meet Attendees</h3>
+          <p>See people attending the same event and connect safely.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section planner" id="planner">
+      <div>
+        <p class="eyebrow">Unique Feature</p>
+        <h2>Weekend Planner</h2>
+        <p>User enters a budget, city, and interests. Evoria creates a full weekend plan with matching events.</p>
+      </div>
+      <form class="planner-form" id="planner-form">
+        <label>
+          Budget
+          <input id="planner-budget" type="text" value="Rs 500">
+        </label>
+        <label>
+          City
+          <input id="planner-city" type="text" value="Bangalore">
+        </label>
+        <label>
+          Interests
+          <input id="planner-interests" type="text" value="Tech + Food">
+        </label>
+        <button type="submit">Create Weekend Plan</button>
+      </form>
+      <div class="plan-output" id="plan-output">
+        <h3>Your Weekend Plan</h3>
+        <p><strong>Saturday:</strong> AI Startup Weekend, networking cafe meetup.</p>
+        <p><strong>Sunday:</strong> Indiranagar Street Food Crawl under budget.</p>
+      </div>
+    </section>
+
+    <section class="section organizer" id="organizer">
+      <div class="section-heading">
+        <p class="eyebrow">Organizer Dashboard</p>
+        <h2>Create, manage, and grow events</h2>
+        <p class="founder-line">Founded by Chandana.</p>
+      </div>
+      <div class="organizer-grid">
+        <article>
+          <h3>Create Events</h3>
+          <p>Add title, category, date, venue, tickets, and capacity.</p>
+        </article>
+        <article>
+          <h3>Upload Posters</h3>
+          <p>Publish event banners, gallery images, and sponsor graphics.</p>
+        </article>
+        <article>
+          <h3>Manage Registrations</h3>
+          <p>Track attendees, waitlists, check-ins, refunds, and passes.</p>
+        </article>
+        <article>
+          <h3>View Analytics</h3>
+          <p>Monitor sales, category demand, traffic sources, and repeat users.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Evoria | Founder: Chandana</p>
+    <p>Discover events, book tickets, meet communities, and plan better weekends.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
